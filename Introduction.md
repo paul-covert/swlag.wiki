@@ -1,1 +1,7 @@
-# 
+swlag is numerical package, written in Python, to calculate the travel time of water from the inlet of a research vessel's underway seawater line to the lab.
+
+Seawater underway lines are commonly installed on oceanographic research vessels to enable sampling and analyis of surface seawater while the vessel is in transit. The core measurements are temperature (_T_) and salinity (_S_). Instruments to measure additional properties, such as chlorophyll-_a_ fluorescence and CO2 partial pressure, are also commonly attached to the seawater line. When paired with ship's GPS data, maps of these surface seawater properties can be made.
+
+It is important to recognize that it takes a finite amount of time for the seawater to flow from the inlet in the ship's hull to the outlet in the lab. As a result, the time at which an analysis was made in the lab was made is not the same as the time at which the analyzed water entered the seawater line. Without correcting for the travel time, a spatial and temporal bias in imparted to the analytical data. There is also mixing along the seawater line. Flow rate and total volume of the seawater line impact the extent of mixing. Knowledge of these parameters can be used to accurately place measurements from the Loop in both geographic and temperature-salinity space.
+
+Originally implemented for use with data collected from "The Loop" aboard the Canadian Coast Guard Vessel John P. Tully, this code can be used for any underway seawater line that has temperature sensors at both the inlet and outlet (laboratory) ends of the line.
